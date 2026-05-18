@@ -1,0 +1,6 @@
+C:\Users\José Saldanha\.portugol\Media_veto_Matriz.por
+C:\Users\José Saldanha\.portugol\Soma_de_numeros.por
+C:\Users\José Saldanha\.portugol\Compra_Com_Imposto.por
+C:\Users\José Saldanha\.portugol\Lucro_Mensal.por
+C:\Users\José Saldanha\.portugol\Votar.por
+C:\Users\José Saldanha\.portugol\imposto.por
